@@ -28,3 +28,6 @@ Mesuese matematike me pervoje ne arsimin publik dhe privat, e licensuar per usht
 ## Kontakt
 Email: aferditatema@yahoo.com
 Vendndodhja: Tirane, Shqiperi
+
+## Projekte
+- CV personale ne HTML, CSS dhe JavaScript, e publikuar ne GitHub
