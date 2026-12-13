@@ -5,6 +5,7 @@ css
 docs
 index.html
 js
+private
 scripts
 
 ./content:
@@ -20,6 +21,9 @@ structure.txt
 
 ./js:
 script.js
+
+./private:
+notes.txt
 
 ./scripts:
 stats.sh
