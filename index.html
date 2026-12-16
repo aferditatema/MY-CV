@@ -2,77 +2,184 @@
 <html lang="sq">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aferdita Tema - CV</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aferdita Tema | Mësuese e Matematikës dhe TIK</title>
+  <meta name="description" content="CV e Aferdita Temës, mësuese e Matematikës dhe TIK në Tiranë: arsimi, përvoja, aftësitë dhe kontakti.">
+  <meta property="og:title" content="Aferdita Tema | Mësuese e Matematikës dhe TIK">
+  <meta property="og:description" content="Arsimi, përvoja mësimore, aftësitë dhe kontakti.">
+  <meta property="og:type" content="profile">
+  <meta name="theme-color" content="#0b1f4d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Aferdita Tema</h1>
-    <p>Mesuese e Matematikes dhe Informatikes</p>
+  <a class="skip" href="#main">Kalo te përmbajtja</a>
+
+  <!-- Navigimi -->
+  <header class="header">
+    <nav class="nav wrap" aria-label="Navigimi kryesor">
+      <a class="logo" href="#home">Aferdita Tema</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Hap menunë">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu" id="menu">
+        <li><a href="#home">Kreu</a></li>
+        <li><a href="#about">Rreth meje</a></li>
+        <li><a href="#skills">Aftësitë</a></li>
+        <li><a href="#education">Arsimi</a></li>
+        <li><a href="#experience">Përvoja</a></li>
+        <li><a href="#languages">Gjuhët</a></li>
+        <li><a href="#contact">Kontakti</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main>
-    <section id="profili">
-      <h2>Profili</h2>
-      <p>Mesuese matematike me pervoje ne arsimin publik dhe privat, e licensuar per ushtrimin e profesionit te mesuesise ne Shqiperi. Person bashkepunues dhe social, qe punon si individualisht ashtu edhe ne grup.</p>
+  <main id="main">
+    <!-- Hyrja -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Aferdita Tema</h1>
+          <p class="role">Mësuese e Matematikës dhe TIK</p>
+          <p class="lead">E licencuar për mësuesi në Shqipëri, me përvojë në arsimin publik dhe privat. Punoj me matematikën dhe teknologjinë, individualisht dhe në grup.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#about">Rreth meje</a>
+            <a class="btn btn-outline" href="#contact">Më kontaktoni</a>
+          </div>
+        </div>
+
+        <div class="visual">
+          <!-- Fotoja juaj: zëvendësoni <i> me <img src="images/foto.jpg" alt="Aferdita Tema"> -->
+          <div class="photo"><i class="fa-solid fa-user-graduate" role="img" aria-label="Vend për foton"></i></div>
+          <svg class="graph" viewBox="0 0 400 400" aria-hidden="true">
+            <path class="axis" d="M20 340H385M60 380V20"/>
+            <path class="curve" d="M60 60Q215 620 370 60"/>
+          </svg>
+          <span class="float f1" aria-hidden="true">π</span>
+          <span class="float f2" aria-hidden="true">∑</span>
+          <span class="float f3" aria-hidden="true">&lt;/&gt;</span>
+        </div>
+      </div>
     </section>
 
-    <section id="aftesite">
-      <h2>Aftesite</h2>
-      <ul>
-        <li>Microsoft Word, PowerPoint, Excel</li>
-        <li>Programim: C, C++, Algoritmike, Baze dhe Strukture te dhenash</li>
-      </ul>
+    <!-- Rreth meje -->
+    <section class="section" id="about">
+      <div class="wrap split reveal">
+        <div>
+          <h2>Rreth meje</h2>
+          <p class="big">Mësuese matematike me përvojë në arsimin publik dhe privat, e licencuar për ushtrimin e profesionit të mësuesisë në Shqipëri. Person bashkëpunues dhe social, që punon si individualisht ashtu edhe në grup.</p>
+        </div>
+        <ul class="highlights">
+          <li class="card"><i class="fa-solid fa-school" aria-hidden="true"></i><div><h3>Arsim publik dhe privat</h3><p>Përvojë mësimore në të dy sektorët.</p></div></li>
+          <li class="card"><i class="fa-solid fa-certificate" aria-hidden="true"></i><div><h3>E licencuar</h3><p>Licencë mësuesie në Republikën e Shqipërisë.</p></div></li>
+          <li class="card"><i class="fa-solid fa-people-group" aria-hidden="true"></i><div><h3>Bashkëpunuese dhe sociale</h3><p>Punë individuale dhe në grup.</p></div></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="edukimi">
-      <h2>Edukimi</h2>
-      <ul>
-        <li>Master i Shkencave ne Mesues ne Matematike per arsimin e mesem dhe te larte, Universiteti i Tiranes, 2018</li>
-        <li>Bachelor ne Matematike, Universiteti i Tiranes, 2016</li>
-        <li>Licence ne ushtrimin e profesionit te mesuesise ne Republiken e Shqiperise, 2020</li>
-      </ul>
+    <!-- Aftësitë -->
+    <section class="section tint" id="skills">
+      <div class="wrap reveal">
+        <h2>Aftësitë</h2>
+        <h3 class="group">Programet e zyrës</h3>
+        <ul class="grid">
+          <li class="card skill"><i class="fa-solid fa-file-word" aria-hidden="true"></i>Microsoft Word</li>
+          <li class="card skill"><i class="fa-solid fa-file-powerpoint" aria-hidden="true"></i>Microsoft PowerPoint</li>
+          <li class="card skill"><i class="fa-solid fa-file-excel" aria-hidden="true"></i>Microsoft Excel</li>
+        </ul>
+        <h3 class="group">Programim dhe aftësi teknike</h3>
+        <ul class="grid">
+          <li class="card skill"><i class="fa-solid fa-code" aria-hidden="true"></i>C</li>
+          <li class="card skill"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i>C++</li>
+          <li class="card skill"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i>Algoritme</li>
+          <li class="card skill"><i class="fa-solid fa-database" aria-hidden="true"></i>Bazat dhe strukturat e të dhënave</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="pervoja">
-      <h2>Pervoja</h2>
-      <ul>
-        <li>2024-2025: Mesuese Matematike - TIK, Shkolla 9-vjecare Bashkim Fino dhe Gjimnazi Luan Hajdaraga, Tirane</li>
-        <li>2023-2024: Mesuese Matematike, Gjimnazi John F. Kennedy dhe Arben Broci, Tirane</li>
-        <li>2022-2023: Mesuese Matematike - TIK, Shkolla 9-vjecare Ali Demi dhe qendra SIDI EDUCATION, Tirane</li>
-        <li>2021-2022: Mesuese Matematike - TIK, Shkolla 9-vjecare Niko Hoxha, Kamez</li>
-        <li>2019-2020: Mesuese Matematike - Fizike, Shkolla e bashkuar Qzim Shehu, Shtiqen, Kukes</li>
-        <li>2018-2019 dhe 2020-2021: Mesuese Matematike, Gjimnazi Havzi Nela, Kukes</li>
-      </ul>
+    <!-- Arsimi -->
+    <section class="section" id="education">
+      <div class="wrap reveal">
+        <h2>Arsimi dhe licencimi</h2>
+        <ul class="grid wide">
+          <li class="card edu"><span class="year">2018</span><h3>Master i Shkencave në Mësimdhënie të Matematikës për Arsimin e Mesëm dhe të Lartë</h3><p>Universiteti i Tiranës</p></li>
+          <li class="card edu"><span class="year">2016</span><h3>Diplomë Bachelor në Matematikë</h3><p>Universiteti i Tiranës</p></li>
+          <li class="card edu"><span class="year">2020</span><h3>Licencë Profesionale për Mësuesi</h3><p>Republika e Shqipërisë</p></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="gjuhet">
-      <h2>Gjuhet</h2>
-      <ul>
-        <li>Shqip (gjuhe amtare)</li>
-        <li>Anglisht (B1)</li>
-      </ul>
+    <!-- Përvoja -->
+    <section class="section navy" id="experience">
+      <div class="wrap reveal">
+        <h2>Përvoja profesionale</h2>
+        <ol class="timeline">
+          <li><time>2024–2025</time><div class="card"><h3>Mësuese e Matematikës dhe TIK</h3><p>Shkolla 9-vjeçare “Bashkim Fino” dhe Shkolla e Mesme “Luan Hajdaraga”</p><p class="place">Tiranë</p></div></li>
+          <li><time>2023–2024</time><div class="card"><h3>Mësuese e Matematikës</h3><p>Shkolla e Mesme “John F. Kennedy” dhe Shkolla e Mesme “Arben Broci”</p><p class="place">Tiranë</p></div></li>
+          <li><time>2022–2023</time><div class="card"><h3>Mësuese e Matematikës dhe TIK</h3><p>Shkolla 9-vjeçare “Ali Demi” dhe Qendra SIDI EDUCATION</p><p class="place">Tiranë</p></div></li>
+          <li><time>2021–2022</time><div class="card"><h3>Mësuese e Matematikës dhe TIK</h3><p>Shkolla 9-vjeçare “Niko Hoxha”</p><p class="place">Kamëz</p></div></li>
+          <li><time>2019–2020</time><div class="card"><h3>Mësuese e Matematikës dhe Fizikës</h3><p>Shkolla e Bashkuar “Qzim Shehu”</p><p class="place">Shtiqen, Kukës</p></div></li>
+          <li><time>2018–2019 dhe 2020–2021</time><div class="card"><h3>Mësuese e Matematikës</h3><p>Shkolla e Mesme “Havzi Nela”</p><p class="place">Kukës</p></div></li>
+        </ol>
+      </div>
     </section>
 
-    <section id="projekte">
-      <h2>Projekte</h2>
-      <ul>
-        <li>CV personale ne HTML, CSS dhe JavaScript, e publikuar ne GitHub</li>
-      </ul>
+    <!-- Gjuhët -->
+    <section class="section" id="languages">
+      <div class="wrap reveal">
+        <h2>Gjuhët</h2>
+        <ul class="grid wide">
+          <li class="card lang"><h3>Shqip</h3><p>Gjuhë amtare</p></li>
+          <li class="card lang"><h3>Anglisht</h3><p>Niveli B1</p></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="kontakt">
-      <h2>Kontakt</h2>
-      <p>Email: <a href="mailto:aferditatema@yahoo.com">aferditatema@yahoo.com</a></p>
-      <p>Vendndodhja: Tirane, Shqiperi</p>
+    <!-- Projektet -->
+    <section class="section tint" id="projects">
+      <div class="wrap reveal">
+        <h2>Projekte</h2>
+        <article class="card project">
+          <i class="fa-brands fa-github" aria-hidden="true"></i>
+          <div>
+            <h3>Faqja personale e CV-së</h3>
+            <p>Faqe personale e zhvilluar me HTML, CSS dhe JavaScript, e publikuar në GitHub.</p>
+            <!-- Shtoni këtu lidhjen: <a href="URL-JA-JUAJ">Shiko në GitHub</a> -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kontakti -->
+    <section class="section" id="contact">
+      <div class="wrap reveal">
+        <div class="contact">
+          <h2>Le të lidhemi</h2>
+          <p>Për mundësi bashkëpunimi ose pyetje rreth mësimdhënies, më shkruani.</p>
+          <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:aferditatema@yahoo.com">aferditatema@yahoo.com</a></p>
+          <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Tiranë, Shqipëri</p>
+          <a class="btn btn-light" href="mailto:aferditatema@yahoo.com">Dërgo email</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; <span id="year"></span> Aferdita Tema</p>
+  <!-- Fundi i faqes -->
+  <footer class="footer">
+    <div class="wrap">
+      <p class="logo">Aferdita Tema</p>
+      <p>Mësuese e Matematikës dhe TIK</p>
+      <nav aria-label="Lidhje të shpejta">
+        <a href="#home">Kreu</a><a href="#about">Rreth meje</a><a href="#skills">Aftësitë</a><a href="#education">Arsimi</a><a href="#experience">Përvoja</a><a href="#languages">Gjuhët</a><a href="#contact">Kontakti</a>
+      </nav>
+      <p>© <span id="year"></span> Aferdita Tema. Të gjitha të drejtat e rezervuara.</p>
+    </div>
   </footer>
 
+  <button class="to-top" type="button" aria-label="Kthehu në fillim"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
   <script src="js/script.js"></script>
 </body>
 </html>
